@@ -1,51 +1,70 @@
 # Dennis K. Njagi | Kimnovix
 
-### Who I Am
-I engineer automation workflows, data pipelines, and intelligent tracking systems that modernize operations for agricultural and technical enterprises. I help businesses eliminate manual bottlenecks by bridging biological workflows and scalable digital architecture.
+**I build scheduled reports, stock alerts and AI assistants that take repetitive record-keeping off Kenyan farms, agro-vets and clinics.** Your numbers arrive in your inbox on schedule, checked, without anyone compiling them by hand.
+
+Background: animal science and day-to-day livestock production, which is why the tools are built around the records farms and clinics actually keep (Excel sheets, CSV exports, delivery notes, contracts).
+
+---
+
+### Try These Live
+
+| App | What it does | Link |
+|---|---|---|
+| Agro-Vet 24/7 Assistant | Answers price, bulk discount, M-Pesa, delivery and returns questions in English, Swahili or Sheng, only from the shop's own documents, and cites the file behind each answer | https://nova-agrovet-assistant.onrender.com |
+| Complaint Reply Drafter | Turns an angry customer message into a calm, ready-to-send reply in seconds | https://kimnovix-complaint-responder.onrender.com |
+| Egg Production Tracker | Records daily egg counts through a web form and a JSON API | https://kimnovix-egg-tracker.onrender.com |
+| Browser Coach | A prediction tool that runs entirely in the browser, no install | https://kimnovix.github.io/browser-coach |
+
+*The Render apps run on a free tier. The first load after a quiet spell takes 30 to 50 seconds.*
+
+---
 
 ### What I Build
 
-**Project 1: Kimnovix Agri-OS [Edge Systems & Architecture]**
-- **Problem:** Agricultural edge environments lack reliable internet, forcing reliance on fragile spreadsheets and human memory for critical clinical and agronomic decisions.
-- **Solution:** Engineered an offline-first, deterministic operating system featuring KVB-compliant veterinary dosing (mg/kg), an automated crop agronomy calculator, and a Swine Markov behavioral digital twin.
-- **Tools:** Python 3.11, FastAPI, Streamlit, Docker Compose, Deterministic RAG
-- **Result:** Replaces guesswork and cloud dependency with mathematically rigid, locally containerized farm intelligence via a command terminal and WhatsApp webhook.
-- **Code:** https://github.com/Kimnovix/kimnovix-agri-os
+**1. AI Client Operations Suite** ([kimnovix-ai-client-operations](https://github.com/Kimnovix/kimnovix-ai-client-operations))
+- **Problem:** small businesses lose hours every week compiling sales, stock and production figures by hand, and answering the same customer questions on WhatsApp.
+- **What it does:**
+  - A Monday 7:00 AM livestock digest that turns daily headcount, mortality and feed records (Excel or CSV) into exact KPIs, week-on-week changes, threshold alerts and a short summary written from the checked figures. Installs with a double-click.
+  - An evening sales email and a 7:00 AM dispensary stock alert that say exactly what to reorder, scheduled to retry through power cuts and dropped internet.
+  - Contract and document Q&A over PDF and Word files, with page citations.
+  - A 24/7 customer support assistant that answers only from the business's own documents (live above).
+- **Tools:** Python, Anthropic Claude API, Flask, Gunicorn, Render, pandas, openpyxl, automated self-tests on every module.
+- **Result:** reports are produced and emailed unattended on schedule, and the livestock digest checks its AI-written summary against the computed numbers before sending it.
 
-**Project 2: AI Client Operations Suite [AI + APIs]**
-- **Problem:** Field supervisors and enterprise teams waste hours manually logging data, evaluating environmental conditions, and summarizing meetings.
-- **Solution:** Engineered a suite of Python CLI tools and autonomous agents utilizing the Anthropic SDK and OpenWeatherMap API for stateful chat, structured JSON data extraction, and tool-calling execution.
-- **Tools:** Python, Anthropic SDK (Claude Haiku), REST APIs, JSON Schema
-- **Result:** Replaces manual field reporting and synthesis with deterministic, AI-driven terminal applications.
-- **Code:** https://github.com/Kimnovix/kimnovix-ai-client-operations
+**2. Kimnovix Agri-OS** ([kimnovix-agri-os](https://github.com/Kimnovix/kimnovix-agri-os))
+- **Problem:** farms often work without reliable internet, so calculations live in notebooks and memory.
+- **What it does:** offline decision support for livestock and crop calculations (dose volumes from formularies, irrigation and compost estimates, a swine behaviour model), in English or Kiswahili, through a Streamlit terminal or a webhook. Every number comes from fixed formulas, never from AI-generated text.
+- **Tools:** Python 3.11, FastAPI, Streamlit, Docker Compose, CI tests.
+- **Result:** the same question always gives the same answer, with no cloud dependency. Decision support only: every veterinary figure carries the Kenya Veterinary Board notice and needs sign-off by a registered professional.
 
-**Project 3: SMP Tracker [ML + API]**
-- **Problem:** Manually tracking fitness data and calculating coaching parameters took excessive time and lacked predictive insight.
-- **Solution:** Engineered an automated predictive pipeline that evaluates daily biometric inputs against a trained machine learning classifier to generate immediate coaching feedback.
-- **Tools:** Python, scikit-learn, pandas
-- **Result:** Delivers prediction and coaching instantly while exporting a weekly JSON report.
-- **Code:** https://github.com/Kimnovix/smp-tracker
+**3. SMP Tracker** ([smp-tracker](https://github.com/Kimnovix/smp-tracker))
+- **Problem:** daily fitness check-ins gave no early signal of whether a goal would be hit.
+- **What it does:** scores each day's inputs with a trained Random Forest classifier and returns a prediction, a confidence score and a coaching note, plus a weekly JSON report.
+- **Tools:** Python, scikit-learn, pandas.
 
-**Project 4: API Dashboard [Data Pipeline]**
-- **Problem:** Community performance metrics were fragmented, making it difficult to assess protocol adherence and skill engagement at a glance.
-- **Solution:** Built a terminal-based analytics dashboard that parses raw community data, computes averages, and generates text-based data visualizations.
-- **Tools:** Python, built-in JSON libraries
-- **Result:** Consolidates unstructured data into a unified visual summary and structured JSON export in a single command.
-- **Code:** https://github.com/Kimnovix/api-dashboard
+**4. API Dashboard** ([api-dashboard](https://github.com/Kimnovix/api-dashboard))
+- **Problem:** community performance data was scattered and hard to read at a glance.
+- **What it does:** a terminal dashboard that parses raw member data, charts a 7-day step volume and exports a structured JSON summary in one command.
+- **Tools:** Python standard library.
 
-**Project 5: Browser Coach [Web Tool]**
-- **Problem:** End-users needed performance prediction without the friction of installing local Python environments or server backends.
-- **Solution:** Developed a client-side prediction engine and coaching generator that manipulates the DOM to run entirely in the browser.
-- **Tools:** JavaScript, DOM API, Fetch API
-- **Result:** Delivers zero-setup coaching accessible on any device with a web browser.
-- **Code:** https://github.com/Kimnovix/browser-coach
+**5. Browser Coach** ([browser-coach](https://github.com/Kimnovix/browser-coach))
+- **Problem:** users needed predictions without installing Python or running a server.
+- **What it does:** the prediction and coaching logic running fully in the browser, with a session history.
+- **Tools:** JavaScript, DOM API.
+
+---
 
 ### What I Offer
-- Architecting relational PostgreSQL database schemas for operational tracking.
-- Engineering autonomous AI tool-calling agents and prompt guardrails via Anthropic/OpenAI SDKs.
-- Building automated data pipelines and dashboard integrations in Python.
-- Designing local machine learning classifiers for predictive analytics.
-- Deploying multi-platform automation workflows utilizing n8n and Docker.
+
+- **Scheduled reports and stock alerts** from the Excel or CSV files you already keep, emailed on a fixed day and time.
+- **A customer support assistant** that answers only from your own price list, policies and FAQ, in English, Swahili or Sheng.
+- **Document Q&A** for contracts, supplier agreements and policies, with page references.
+- **Small Flask web apps** for data entry and tracking, deployed and maintained.
+
+**Not offered yet:** WhatsApp Business API or M-Pesa Daraja integration, native mobile apps, or animal diagnosis and dosing advice.
+
+---
 
 ### Contact
-Email me directly at kimnovix@gmail.com to discuss system architecture, API integrations, and custom automation workflows.
+
+Email **kimnovix@gmail.com** with what you track today and how long it takes. I reply with what can be automated first.
