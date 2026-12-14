@@ -31,11 +31,10 @@ Background: animal science and day-to-day livestock production, which is why the
 - **Tools:** Python, Anthropic Claude API, Flask, Gunicorn, Render, pandas, openpyxl, automated self-tests on every module.
 - **Result:** reports are produced and emailed unattended on schedule, and the livestock digest checks its AI-written summary against the computed numbers before sending it.
 
-**2. Kimnovix Agri-OS** ([kimnovix-agri-os](https://github.com/Kimnovix/kimnovix-agri-os))
-- **Problem:** farms often work without reliable internet, so calculations live in notebooks and memory.
-- **What it does:** offline decision support for livestock and crop calculations (dose volumes from formularies, irrigation and compost estimates, a swine behaviour model), in English or Kiswahili, through a Streamlit terminal or a webhook. Every number comes from fixed formulas, never from AI-generated text.
-- **Tools:** Python 3.11, FastAPI, Streamlit, Docker Compose, CI tests.
-- **Result:** the same question always gives the same answer, with no cloud dependency. Decision support only: every veterinary figure carries the Kenya Veterinary Board notice and needs sign-off by a registered professional.
+**2. Browser Coach** ([browser-coach](https://github.com/Kimnovix/browser-coach), live: https://kimnovix.github.io/browser-coach)
+- **Problem:** users needed predictions without installing Python or running a server.
+- **What it does:** the prediction and coaching logic running fully in the browser, with a session history.
+- **Tools:** JavaScript, DOM API.
 
 **3. SMP Tracker** ([smp-tracker](https://github.com/Kimnovix/smp-tracker))
 - **Problem:** daily fitness check-ins gave no early signal of whether a goal would be hit.
@@ -46,11 +45,6 @@ Background: animal science and day-to-day livestock production, which is why the
 - **Problem:** community performance data was scattered and hard to read at a glance.
 - **What it does:** a terminal dashboard that parses raw member data, charts a 7-day step volume and exports a structured JSON summary in one command.
 - **Tools:** Python standard library.
-
-**5. Browser Coach** ([browser-coach](https://github.com/Kimnovix/browser-coach))
-- **Problem:** users needed predictions without installing Python or running a server.
-- **What it does:** the prediction and coaching logic running fully in the browser, with a session history.
-- **Tools:** JavaScript, DOM API.
 
 ---
 
